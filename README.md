@@ -1,4 +1,4 @@
 # simpleproject
 This is my first Git Repository.
 <br>
-Author - Tejas Koshti
+Author - Tejas Koshti(A)
